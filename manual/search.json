@@ -1,0 +1,394 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "SINTERYTHMIA",
+    "section": "",
+    "text": "Thank you for choosing SINTERYTHMIA: A PEPERNOTEN WARS RHYTHM GAME from Olivetree Studios. Please read this instruction manual carefully before you play, and keep it in a safe place, next to your shoe by the chimney. Tap your foot while you read. It helps.\n\n▶ Play now\n\n\n\n\nThe Story: who stole the rhythm of Pakjesavond\nGetting Started: start the game, pick a song, install it as an app\nControls: keyboard and touch screen\nThe Notes: four colours, hold notes and gold\nThe Game Screen: FIELD and BATTLE, and what the bars mean\nThe Songs: five places, ten songs\nScoring: difficulty, HP, combo, ranks and pepernoten\nThe Cast: Sint, the Pieten and the opposition\nOptions: note speed, timing and the picture\nCredits\n\n\nEpilepsy warning. A very small number of people may have seizures when exposed to flashing lights and patterns, including the flashes, explosions and blinking notes in this game. If you or anyone in your family has epilepsy, talk to a doctor before playing. Stop playing at once if you feel dizzy or unwell. Take a 10–15 minute break every hour, and eat a pepernoot."
+  },
+  {
+    "objectID": "story.html",
+    "href": "story.html",
+    "title": "The Story",
+    "section": "",
+    "text": "Every year, on the 5th of December, the Netherlands celebrates Pakjesavond. Shoes are filled, poems are read, and the whole country sings the old Sinterklaas songs. Those songs are the heartbeat of the evening. Without them, nothing moves.\nSanta Claus and his Cola Empire know this very well.\nThe Cola Empire has stolen the rhythm of Pakjesavond. Without it no Piet can march, no pepernoot can fly and no song can be sung. The canals of Utrecht have gone quiet. Even the street organ in the polder has lost its waltz.\n\n\n\nSinterklaas has beaten the Cola Empire before, but this time his golden staff alone won’t do. He and his Pieten must win back every song, beat by beat: from the canals of Utrecht, through Madrid, the Flatlands and the North Sea, all the way to the Domplein at midnight.\nPakjesavond is out of tune. Only you can keep the beat.\n\nThe story screen appears only the first time you press Start. Missed it? You just read it."
+  },
+  {
+    "objectID": "getting-started.html",
+    "href": "getting-started.html",
+    "title": "Getting Started",
+    "section": "",
+    "text": "Open the game in your web browser, or tap the Sinterythmia app icon if you installed it. No download or account is needed.\nThe Olivetree Studios intro plays. Press Enter or tap to skip it.\nThe title screen shows the logo and how many pepernoten you have earned. Press Enter (or tap) to start. Press O (or tap OPTIONS) for the options.\nThe first time you start, the story appears. After that you go straight to the song list."
+  },
+  {
+    "objectID": "getting-started.html#song-select",
+    "href": "getting-started.html#song-select",
+    "title": "Getting Started",
+    "section": "Song select",
+    "text": "Song select\n\n\n\nThere are 5 places with 2 songs each: a FIELD song and a BATTLE song. That makes 10 songs.\n\n\n\n\n\n\n\n\nKeyboard\nTouch\nWhat it does\n\n\n\n\n↑ ↓\ntap a song\nPick a song. A short preview plays\n\n\n← →\ntap < or >\nShow your best ranks on another level\n\n\nEnter\ntap the same song again\nChoose the song. The game asks for your level\n\n\nEsc\nBACK\nBack to the title"
+  },
+  {
+    "objectID": "getting-started.html#pick-your-level",
+    "href": "getting-started.html#pick-your-level",
+    "title": "Getting Started",
+    "section": "Pick your level",
+    "text": "Pick your level\n\n\n\nEvery time you choose a song, the game asks how hard you want it:\n\n\n\nLevel\nButtons\n\n\n\n\nEASY (HULPPIET)\n2: red mitre and green S, one per hand\n\n\nMEDIUM (HOOFDPIET)\n3: adds the gold pepernoot\n\n\nHARD (SINT)\nall 4: adds the blue star\n\n\n\nPick one with ↑ ↓ and Enter, or tap it. Esc goes back to the songs. The game remembers your last choice. New to rhythm games? Start on EASY.\nEach row shows whether the song is FIELD or BATTLE, its title and your best rank on the chosen difficulty. FC next to the rank means you once played it without a single miss. A blinking NEW means you haven’t played it yet. The bar at the bottom shows your best score and combo, plus the song’s source and tempo (BPM)."
+  },
+  {
+    "objectID": "getting-started.html#unlocking-songs",
+    "href": "getting-started.html#unlocking-songs",
+    "title": "Getting Started",
+    "section": "Unlocking songs",
+    "text": "Unlocking songs\n\n\n\nAt first only song 1, Sinterklaas Kapoentje, is open. Clear a song on any difficulty and the next one opens. Locked rows show - LOCKED -, and the place name stays ??? until you get there. Clear the very last song and you get the ending.\nYour open songs, records and pepernoten are saved in this browser."
+  },
+  {
+    "objectID": "getting-started.html#starting-a-song",
+    "href": "getting-started.html#starting-a-song",
+    "title": "Getting Started",
+    "section": "Starting a song",
+    "text": "Starting a song\n\n\n\nEvery song starts with a title card and a count-in: 3, 2, 1, GO! Use it to find the beat. Then the notes come sliding in from the right.\nIf your HP runs out, the song is failed. You can TRY AGAIN or go back to the SONG LIST. See Scoring."
+  },
+  {
+    "objectID": "getting-started.html#sound",
+    "href": "getting-started.html#sound",
+    "title": "Getting Started",
+    "section": "Sound",
+    "text": "Sound\nAll music is played live by a built-in FM synthesiser in the style of 16-bit consoles. Browsers only allow sound after your first key press or tap. In the menus, press M to turn the music on or off.\nPlay with sound on. This is a rhythm game: you hit the notes in time with the music. Wired headphones or the device’s own speakers work best. Using Bluetooth headphones? Read Options first."
+  },
+  {
+    "objectID": "getting-started.html#installing-as-an-app",
+    "href": "getting-started.html#installing-as-an-app",
+    "title": "Getting Started",
+    "section": "Installing as an app",
+    "text": "Installing as an app\nThe game lives at https://olivethree.github.io/sinterythmia/. You can play it right there in the browser, but it is nicer as an app: it opens full screen, gets its own icon and also works without internet.\nAndroid phone or tablet (Chrome)\n\nOpen the address above in Chrome.\nTap Install in the pop-up. No pop-up? Tap the ⋮ menu (top right) → Add to Home screen → Install.\nOpen Sinterythmia from your home screen, turn the phone sideways and tap to start.\n\nSamsung Internet: tap ≡ (bottom right) → Add page to → Home screen.\niPhone or iPad (Safari)\n\nOpen the address above in Safari.\nTap the Share button (square with an arrow ↑) → scroll down → Add to Home Screen → Add.\nOpen Sinterythmia from your home screen, turn the device sideways and tap to start.\n\nChrome on iPhone: tap Share (in the address bar) → Add to Home Screen.\nComputer (Chrome or Edge)\n\nOpen the address above.\nClick the install icon at the right end of the address bar (a small screen with an arrow). No icon? Open the browser menu (⋮ or …) and look for Install.\nThe game opens in its own window and appears with your other apps."
+  },
+  {
+    "objectID": "getting-started.html#playing-offline",
+    "href": "getting-started.html#playing-offline",
+    "title": "Getting Started",
+    "section": "Playing offline",
+    "text": "Playing offline\nOnce you have opened the game with an internet connection, your device keeps a copy. After that it also runs without internet: on a train, on a plane, or in a steamboat halfway from Spain. Open it once online now and then to get the latest version."
+  },
+  {
+    "objectID": "getting-started.html#playing-on-a-phone-or-tablet",
+    "href": "getting-started.html#playing-on-a-phone-or-tablet",
+    "title": "Getting Started",
+    "section": "Playing on a phone or tablet",
+    "text": "Playing on a phone or tablet\nOn a touch screen four big buttons appear beside the picture while a song plays: two for each thumb. Turn your phone sideways for the biggest picture. On a phone the picture fills the screen by default. See Options to change that."
+  },
+  {
+    "objectID": "controls.html",
+    "href": "controls.html",
+    "title": "Controls",
+    "section": "",
+    "text": "Sinterythmia has four buttons, one for each kind of note. Every note shows a colour and a symbol; press the button with the same colour and symbol when the note reaches the ring. Two buttons are for your left hand, two for your right.\nYou don’t always need all four. EASY uses two buttons (red mitre and green S, one for each hand), MEDIUM three (adds the gold pepernoot) and HARD all four."
+  },
+  {
+    "objectID": "controls.html#keyboard",
+    "href": "controls.html#keyboard",
+    "title": "Controls",
+    "section": "Keyboard",
+    "text": "Keyboard\n\n\n\n\n\n\n\nAction\nKeys\n\n\n\n\nHit a note\nthe note’s own key: D F (left hand), J K (right hand)\n\n\nHold a note\nkeep that key down until the end of the bar\n\n\nPause (resume, retry or quit)\nP, Esc or Enter\n\n\nMove in menus\narrow keys\n\n\nOK in menus\nEnter or Z\n\n\nBack in menus\nEsc or X\n\n\nOptions (on the title screen)\nO\n\n\nMusic on/off (in menus)\nM\n\n\nSwitch view: sharp pixels / fill screen\nF (in menus)\n\n\n\nIn BATTLE songs the key letters stand next to the lanes, so you can check them while you play."
+  },
+  {
+    "objectID": "controls.html#touch-screen",
+    "href": "controls.html#touch-screen",
+    "title": "Controls",
+    "section": "Touch screen",
+    "text": "Touch screen\nTurn the phone sideways. The four buttons sit in the dark bars beside the picture, so your thumbs never cover the notes: the red mitre and gold pepernoot under your left thumb, the green S and blue star under your right thumb.\n\n\n\n\n\n\n\n\n\n\nControl\nWhat it does\n\n\n\n\nPress a button\nHit a note of that colour\n\n\nKeep your thumb down\nHold a note until the end of its bar\n\n\nII (top right)\nPause. Then choose RESUME, RETRY or QUIT TO SONG LIST\n\n\nOPTIONS (title screen)\nOptions, including VIEW\n\n\nTap a menu item\nPick it. On the song list, tap a song once to pick it and again to play\n\n\n\nOnly the buttons your level uses are shown: on EASY just the two top ones, on MEDIUM three. Holding the phone upright works too: the picture moves to the top and the buttons sit below it."
+  },
+  {
+    "objectID": "controls.html#pause",
+    "href": "controls.html#pause",
+    "title": "Controls",
+    "section": "Pause",
+    "text": "Pause\n\n\n\nThe pause screen has three choices: RESUME carries on, RETRY starts the song again, and QUIT TO SONG LIST takes you back to the songs.\nLeaving the browser tab or the app pauses the song by itself. Answer the doorbell in peace: it may be a Piet with a sack.\n\nRest your left index and middle finger on F and D and your right index and middle finger on J and K, like typing. The little bumps on F and J help you find home without looking."
+  },
+  {
+    "objectID": "notes.html",
+    "href": "notes.html",
+    "title": "The Notes",
+    "section": "",
+    "text": "Notes slide in from the right towards the ring on the left. Hit each note at the moment it reaches the ring."
+  },
+  {
+    "objectID": "notes.html#four-colours-four-buttons",
+    "href": "notes.html#four-colours-four-buttons",
+    "title": "The Notes",
+    "section": "Four colours, four buttons",
+    "text": "Four colours, four buttons\nEvery note has a colour and a symbol. Press the matching button: see Controls.\n\n\n\n\n\n\nRED MITRE\n\n\nD · left thumb, top\n\n\nSint’s own hat. In BATTLE songs these are the highest notes, in lane 1: Sint throws the pepernoot.\n\n\n\n\n\n\n\nGOLD PEPERNOOT\n\n\nF · left thumb, bottom\n\n\nA pepernoot with its speckles. Also used for the snare drum when the melody rests.\n\n\n\n\n\n\n\nGREEN S\n\n\nJ · right thumb, top\n\n\nThe chocolate letter S, for Sinterklaas. On EASY it takes all the low notes.\n\n\n\n\n\n\n\nBLUE STAR\n\n\nK · right thumb, bottom\n\n\nThe star over the Domtoren. The lowest notes, and the kick drum."
+  },
+  {
+    "objectID": "notes.html#tap-and-hold",
+    "href": "notes.html#tap-and-hold",
+    "title": "The Notes",
+    "section": "Tap and hold",
+    "text": "Tap and hold\n\nA ball on its own: press its button once as it reaches the ring.\nA ball with a coloured bar behind it is a HOLD note: press on the ball, keep the button down until the end of the bar reaches the ring, then let go. Let go too early and it is a MISS."
+  },
+  {
+    "objectID": "notes.html#gold-notes",
+    "href": "notes.html#gold-notes",
+    "title": "The Notes",
+    "section": "Gold notes",
+    "text": "Gold notes\n\n\n\nAny note can have a gold rim and a glow. Gold notes are part of the Piet chain. Hit them all and the Pieten join in. See The Piet chain."
+  },
+  {
+    "objectID": "notes.html#the-game-is-kind",
+    "href": "notes.html#the-game-is-kind",
+    "title": "The Notes",
+    "section": "The game is kind",
+    "text": "The game is kind\n\nPressed a button when no note is near? Nothing happens. It costs you nothing.\nPressed the wrong button? That does not count as a hit, but it costs nothing either. Press the right one in time and the note is still yours."
+  },
+  {
+    "objectID": "notes.html#judgements",
+    "href": "notes.html#judgements",
+    "title": "The Notes",
+    "section": "Judgements",
+    "text": "Judgements\nEvery note you hit gets a judgement, based on how close you were to the exact moment:\n\n\n\nJudgement\nHow close\n\n\n\n\nPERFECT\nwithin 50 ms (one twentieth of a second)\n\n\nGREAT\nwithin 100 ms\n\n\nGOOD\nwithin 150 ms\n\n\nMISS\nfurther off, or not hit at all\n\n\n\nOn EASY these windows are 25% wider. On HARD they are 10% narrower.\nA HOLD note is judged twice: once for the head, and once for letting go at the end of the bar."
+  },
+  {
+    "objectID": "notes.html#early-or-late",
+    "href": "notes.html#early-or-late",
+    "title": "The Notes",
+    "section": "Early or late?",
+    "text": "Early or late?\nAny hit that is not PERFECT also shows EARLY or LATE. If you see LATE all the time, you are not slow: your sound may be arriving late. Try the timing offset in Options."
+  },
+  {
+    "objectID": "notes.html#where-the-notes-come-from",
+    "href": "notes.html#where-the-notes-come-from",
+    "title": "The Notes",
+    "section": "Where the notes come from",
+    "text": "Where the notes come from\nThe notes are not random. Before a song starts, the game plays it silently once and writes down every note of the melody: the lead, trumpet, organ or guitar. So the notes you hit are the tune you hear. Sing along and you will hit more.\n\nWhere the song has no melody (intros, bridges), the notes follow the kick and snare drums instead.\nLong melody notes become HOLD notes.\nThe pitch picks the button: the highest notes are red mitres, then gold pepernoten, green S’s, and the lowest are blue stars. When the tune goes up, your fingers go up the row. Kick drums are blue stars and green S’s, the snare is the gold pepernoot.\nIn FIELD songs, notes sit a bit higher or lower with the pitch of the melody. A gold line joins them, and the ring rides along it.\nIn BATTLE songs, each colour has its own lane: red mitre is lane 1 (Sint), then gold, green and blue (the Pieten)."
+  },
+  {
+    "objectID": "screen.html",
+    "href": "screen.html",
+    "title": "The Game Screen",
+    "section": "",
+    "text": "Every song is either a FIELD song or a BATTLE song. They play the same way, but they look different and your hits do different things."
+  },
+  {
+    "objectID": "screen.html#the-status-bar",
+    "href": "screen.html#the-status-bar",
+    "title": "The Game Screen",
+    "section": "The status bar",
+    "text": "The status bar\nThe bar at the top of the screen is the same in both kinds of song. From left to right:\n\n\n\n\nHP bar\nSint’s breath, from 100 down to 0. Misses cost HP. At 0 the song is failed\n\n\n\nScore\nUp to 1,000,000 points. See Scoring\n\n\n\nProgress bar\nHow far into the song you are. A gold mark shows where the Piet chain is\n\n\n\nCombo\nHow many notes in a row you have hit without a miss\n\n\n\nDifficulty\nHULPPIET (easy), HOOFDPIET (medium) or SINT (hard)"
+  },
+  {
+    "objectID": "screen.html#field-songs",
+    "href": "screen.html#field-songs",
+    "title": "The Game Screen",
+    "section": "FIELD songs",
+    "text": "FIELD songs\n\n\n\n\nOne note line runs across the middle of the screen. The ring sits on the left.\nSinterklaas walks from a start to a destination. The bar at the bottom shows both: here from UTRECHT to THE DOMTOREN, with a little Sint showing how far he is.\nEvery hit puts a spring in his step. A miss makes him stumble.\nOn the North Sea he doesn’t walk: he rides his jet ski."
+  },
+  {
+    "objectID": "screen.html#battle-songs",
+    "href": "screen.html#battle-songs",
+    "title": "The Game Screen",
+    "section": "BATTLE songs",
+    "text": "BATTLE songs\n\n\n\n\nFour lanes, one for each member of the party and one for each button: red mitre, gold pepernoot, green S, blue star, top to bottom. The icons on the left show who is who: lane 1 is Sint, lanes 2 to 4 are the Pieten. On a keyboard the key letters D F J K stand beside them.\nA hit makes that party member throw a pepernoot at the enemy. (At Baby Jesus they sing a music note instead.)\nA miss lets the enemy strike back: a gift, a tomato, a charge, a cola can or a falling star, depending on who you are up against.\nThe enemy bar at the bottom shows the enemy’s name and how much fight is left. Your hits empty it.\n\n\n\n\nWhen the enemy bar reaches zero, the enemy is beaten: SANTA IS DOWN! You can keep hitting notes after that for OVERKILL!"
+  },
+  {
+    "objectID": "screen.html#messages",
+    "href": "screen.html#messages",
+    "title": "The Game Screen",
+    "section": "Messages",
+    "text": "Messages\n\n\n\n\n\n\n\nMessage\nWhat it means\n\n\n\n\nPERFECT, GREAT, GOOD, MISS\nHow well you hit the last note\n\n\nEARLY / LATE\nWhich side of the beat a non-perfect hit was on\n\n\nCHOCOLADELETTER! +HP\n50 combo: you get some HP back\n\n\nPIET CHAIN!\nYou hit every gold note. Here come the Pieten\n\n\nPIET CHAIN BROKEN\nYou missed a gold note\n\n\nOVERKILL!\nHits after the enemy is beaten\n\n\nSONG FAILED\nYour HP reached 0"
+  },
+  {
+    "objectID": "screen.html#results",
+    "href": "screen.html#results",
+    "title": "The Game Screen",
+    "section": "Results",
+    "text": "Results\n\n\n\nAfter the song, the results screen shows how many PERFECT, GREAT, GOOD and MISS you got, your max combo, your score and rank, and the pepernoten you earned. Special messages appear for a FULL COMBO (no misses), ALL PERFECT and a NEW RECORD. If a new song has opened, the results screen tells you."
+  },
+  {
+    "objectID": "songs.html",
+    "href": "songs.html",
+    "title": "The Songs",
+    "section": "",
+    "text": "Sinterklaas wins back the rhythm in 5 places, with 2 songs in each. The first is always a FIELD song: Sint travels through the place. The second is a BATTLE song: the party takes on whoever is waiting at the end.\nAll music comes from the soundtrack of Sint vs Santa: The Pepernoten Wars. Each song lasts between 73 and 95 seconds. Every song ends on a closing chord, with one last note to hit. Make it count.\nBPM means beats per minute: the higher the number, the faster the song."
+  },
+  {
+    "objectID": "songs.html#utrecht",
+    "href": "songs.html#utrecht",
+    "title": "The Songs",
+    "section": "1 · Utrecht",
+    "text": "1 · Utrecht\n\n\n\nDusk over the canals, the moon over the Dom. It all starts with the song every Dutch child knows by heart: Sinterklaas Kapoentje. Then Santa, CEO of Big Cola, steps into the street with his sack and starts throwing gifts. Suspicious gifts."
+  },
+  {
+    "objectID": "songs.html#madrid",
+    "href": "songs.html#madrid",
+    "title": "The Songs",
+    "section": "2 · Madrid",
+    "text": "2 · Madrid\n\n\n\nSun, balconies and palm trees. Sint visits his home country with a brand-new paso doble, ¡olé! At the end of the walk, Santa waits with a cola-bottle bazooka and three bad boys from his naughty list, who throw tomatoes."
+  },
+  {
+    "objectID": "songs.html#the-flatlands",
+    "href": "songs.html#the-flatlands",
+    "title": "The Songs",
+    "section": "3 · The Flatlands",
+    "text": "3 · The Flatlands\n\n\n\nCows, ditches and endless green. The street organ plays a waltz, so this place is in 3/4 time: count ONE-two-three, ONE-two-three. Then the wrestling ring opens for El Reno Rojo, also in 3/4."
+  },
+  {
+    "objectID": "songs.html#noordzee",
+    "href": "songs.html#noordzee",
+    "title": "The Songs",
+    "section": "4 · Noordzee",
+    "text": "4 · Noordzee\n\n\n\nGrey waves, container ships and wind turbines. Sint crosses the North Sea on his jet ski to the tune of Drunken Sailor. Watch the end of the song: Katwijk aan Zee comes into view. Then the whole party races on jet skis against Santa’s sleigh, which drops cola cans."
+  },
+  {
+    "objectID": "songs.html#domplein",
+    "href": "songs.html#domplein",
+    "title": "The Songs",
+    "section": "5 · Domplein",
+    "text": "5 · Domplein\n\n\n\nUtrecht at midnight, under the star. The last place, and the slowest songs: Stille Nacht and Heilige Nacht, both in 3/4 time. Slow does not mean easy. The final opponent floats above the Domplein in a manger.\n\n\n\nClear Heilige Nacht for the first time and you see the ending: PAKJESAVOND IS SAVED!, followed by the credits.\n\nSongs in 3/4 time (the Flatlands and the Domplein) feel different. Listen to the count-in and let the waltz carry you."
+  },
+  {
+    "objectID": "scoring.html",
+    "href": "scoring.html",
+    "title": "Scoring",
+    "section": "",
+    "text": "The game asks for your level each time you choose a song (see Pick your level). Each Piet has to start somewhere.\n\n\n\n\n\n\n\n\nLevel\nName\nWhat you get\n\n\n\n\nEASY\nHULPPIET\nNotes on the beat only, about 1–2 notes a second, two buttons (red mitre and green S). Timing windows 25% wider. A miss costs 6 HP\n\n\nMEDIUM\nHOOFDPIET\nEighth notes, holds on phrase endings, about 1.5–3.3 notes a second, three buttons (adds the gold pepernoot). A miss costs 9 HP\n\n\nHARD\nSINT\nEvery melody note, with drum hits in between, all four buttons. Timing windows 10% narrower. A miss costs 12 HP\n\n\n\nClearing a song on any difficulty opens the next one. Your records are kept per difficulty."
+  },
+  {
+    "objectID": "scoring.html#hp",
+    "href": "scoring.html#hp",
+    "title": "Scoring",
+    "section": "HP",
+    "text": "HP\nSint’s HP bar (top left) starts at 100.\n\nEvery MISS costs HP: 6, 9 or 12, depending on the difficulty.\nLetting go of a HOLD note too early costs half of that.\nAt 0 HP Sint is out of breath: SONG FAILED. Choose TRY AGAIN or SONG LIST."
+  },
+  {
+    "objectID": "scoring.html#combo-and-the-chocoladeletter",
+    "href": "scoring.html#combo-and-the-chocoladeletter",
+    "title": "Scoring",
+    "section": "Combo and the chocoladeletter",
+    "text": "Combo and the chocoladeletter\nYour combo counts the notes you hit in a row. A MISS sets it back to zero.\n\n\n\n\n\n\nChocoladeletter\n\n\nEvery 50 combo · +10 HP\n\n\nEvery time your combo reaches another 50, you get a chocolate letter: CHOCOLADELETTER! +HP. That is 10 HP back. An S, of course. For Sinterklaas."
+  },
+  {
+    "objectID": "scoring.html#the-piet-chain",
+    "href": "scoring.html#the-piet-chain",
+    "title": "Scoring",
+    "section": "The Piet chain",
+    "text": "The Piet chain\nAbout 45% of the way into each song, four bars of notes turn gold. A gold mark on the progress bar at the top shows where they are.\nHit every gold note (no MISS) and the Pieten answer the call:\n\nBATTLE songs: PIET CHAIN! PIETEN ATTACK! Five Pieten march in, there is a PEPERNOTEN STORM!, and the enemy loses 20% of its bar in one go. In Madrid the bad boys go into the sack: IN DE ZAK! At Baby Jesus it is a LULLABY CHORUS! of music notes instead: nobody throws anything at a baby.\nFIELD songs: PIET CHAIN! PIETEN PARADE! The Pieten march along behind Sint for the rest of the song.\n\nMiss one gold note and you see PIET CHAIN BROKEN. No Pieten this time.\n\n\n\n\n\n\n1 · Pieten attack!\n\n\n\n\n\n\n\n2 · Pepernoten storm"
+  },
+  {
+    "objectID": "scoring.html#the-enemy-bar",
+    "href": "scoring.html#the-enemy-bar",
+    "title": "Scoring",
+    "section": "The enemy bar",
+    "text": "The enemy bar\nIn BATTLE songs, every hit takes a piece off the enemy’s bar: PERFECT 100, GREAT 70, GOOD 40. The enemy has 72% of what a perfect run would deal, so you don’t need to be perfect to win. Hits after the enemy is beaten show OVERKILL!"
+  },
+  {
+    "objectID": "scoring.html#score",
+    "href": "scoring.html#score",
+    "title": "Scoring",
+    "section": "Score",
+    "text": "Score\nYour score goes up to 1,000,000. In plain words:\n\n900,000 points are for accuracy. A PERFECT counts in full, a GREAT for 70%, a GOOD for 40%, a MISS for nothing.\n100,000 points are for your max combo. Play the whole song without a miss and you get all of them."
+  },
+  {
+    "objectID": "scoring.html#ranks",
+    "href": "scoring.html#ranks",
+    "title": "Scoring",
+    "section": "Ranks",
+    "text": "Ranks\n\n\n\nRank\nScore\n\n\n\n\nS\n950,000 or more\n\n\nA\n850,000 or more\n\n\nB\n720,000 or more\n\n\nC\n550,000 or more\n\n\nD\nbelow 550,000\n\n\n\nNo misses at all? That is a FULL COMBO, and the song list marks it with FC. Every note PERFECT? ALL PERFECT. Sinterklaas will write you a poem."
+  },
+  {
+    "objectID": "scoring.html#pepernoten",
+    "href": "scoring.html#pepernoten",
+    "title": "Scoring",
+    "section": "Pepernoten",
+    "text": "Pepernoten\n\n\n\n\n\n\nPepernoten\n\n\nScore ÷ 10,000 · +25 for a beaten enemy\n\n\nEvery song earns pepernoten: one for every 10,000 points, plus 25 more when you beat the enemy in a BATTLE song. Your total shows on the title screen and the song list."
+  },
+  {
+    "objectID": "scoring.html#records",
+    "href": "scoring.html#records",
+    "title": "Scoring",
+    "section": "Records",
+    "text": "Records\nThe game remembers your best score, rank and combo, and whether you got a full combo, for every song on every difficulty. Beat your best and the results screen shows NEW RECORD! Everything is saved in this browser."
+  },
+  {
+    "objectID": "characters.html",
+    "href": "characters.html",
+    "title": "The Cast",
+    "section": "",
+    "text": "Lane 1 · 100 HP\n\n\nPatron saint of children, sailors and pepernoten. Over 1,700 years old and he still keeps perfect time. In FIELD songs he walks to the beat. In BATTLE songs he leads the party from lane 1.\n\n\n\n\n\n\n\n\nFIELD songs\n\n\nEvery hit puts a spring in his step. Every miss makes him stumble. Keep him walking and he gets where he is going.\n\n\n\n\n\n\n\n\nNoordzee\n\n\nThe steamboat is in for repairs. On the North Sea, Sint rides a jet ski to Katwijk aan Zee. The mitre stays on."
+  },
+  {
+    "objectID": "characters.html#de-pieten",
+    "href": "characters.html#de-pieten",
+    "title": "The Cast",
+    "section": "De Pieten",
+    "text": "De Pieten\n\n\n\n\n\n\nDe Pieten\n\n\nLanes 2–4\n\n\nSint’s loyal helpers. These are roetveegpieten: their faces are smudged with soot from climbing down a thousand chimneys. In BATTLE songs every hit in their lane sends a pepernoot flying at the enemy.\n\n\n\n\n\n\n\nOn the march\n\n\nThe Piet chain\n\n\nHit every gold note and five Pieten march in. In BATTLE songs they bring a pepernoten storm. In FIELD songs they march along behind Sint in a parade.\n\n\n\n\n\n\n\nJet-ski Pieten\n\n\nNoordzee\n\n\nOn the North Sea the whole party rides jet skis. The pepernoten get a little wet."
+  },
+  {
+    "objectID": "characters.html#the-opposition",
+    "href": "characters.html#the-opposition",
+    "title": "The Cast",
+    "section": "The opposition",
+    "text": "The opposition\nEvery BATTLE song has an enemy at the end. Your hits empty their bar. Your misses let them strike back.\n\n\n\n\n\n\nSanta Claus\n\n\nUtrecht · Santa, CEO of Big Cola\n\n\nThe CEO of Big Cola himself. He throws wrapped gifts from his sack whenever you miss. Beat him and SANTA IS DOWN!\n\n\n\n\n\n\n\nGift\n\n\nSanta’s attack\n\n\nNicely wrapped. Do not open.\n\n\n\n\n\n\n\nSanta + Bad Boys\n\n\nMadrid · Naughty List Flamenco\n\n\nIn Madrid Santa brings a cola-bottle bazooka and three bad boys from his naughty list.\n\n\n\n\n\n\n\nBad Boy\n\n\nMadrid · throws tomatoes\n\n\n\"I WAS A BAD BOY!\" Sinterklaas never hurts a child. Complete the Piet chain and they go straight into a Piet’s sack: IN DE ZAK!\n\n\n\n\n\n\n\nTomato\n\n\nBad boys’ attack\n\n\nMessy, but you will survive.\n\n\n\n\n\n\n\nThe sack\n\n\nIN DE ZAK!\n\n\nA free trip to Spain, where naughty children learn their manners.\n\n\n\n\n\n\n\nEl Reno Rojo\n\n\nFlatlands · Lucha del Reno\n\n\nA masked wrestler with antlers and a very shiny nose. He flexes, he charges, and he hates a waltz. Beat him: K.O.! EL RENO ROJO IS PINNED!\n\n\n\n\n\n\n\nSanta’s Sleigh\n\n\nNoordzee · Sleigh on the Waves\n\n\nSanta’s favourite ride, flying low over the waves and dropping cola cans. Empty its bar and the sleigh sinks.\n\n\n\n\n\n\n\nCola Can\n\n\nThe sleigh’s attack\n\n\nGeneric COLA. Lots of sugar, no rhythm.\n\n\n\n\n\n\n\nBaby Jesus\n\n\nDomplein · Heilige Nacht\n\n\nThe last opponent floats over the Domplein in his manger, wide awake and dropping stars. Nobody throws pepernoten here: the party sings him to sleep. His bar is labelled AWAKE.\n\n\n\n\n\n\n\nFalling Star\n\n\nBaby Jesus’ attack\n\n\nPretty, but it stings a little.\n\n\n\n\n\n\n\nAsleep\n\n\nSLAAP, KINDJE, SLAAP…\n\n\nEmpty the AWAKE bar and Baby Jesus falls asleep. He is never hurt. Sweet dreams!"
+  },
+  {
+    "objectID": "options.html",
+    "href": "options.html",
+    "title": "Options",
+    "section": "",
+    "text": "Press O on the title screen (or tap OPTIONS)."
+  },
+  {
+    "objectID": "options.html#note-speed",
+    "href": "options.html#note-speed",
+    "title": "Options",
+    "section": "Note speed",
+    "text": "Note speed\nA higher speed spreads the notes further apart, so busy songs are easier to read. A lower speed gives you more time to see what is coming. The music does not change, only the notes."
+  },
+  {
+    "objectID": "options.html#timing-offset",
+    "href": "options.html#timing-offset",
+    "title": "Options",
+    "section": "Timing offset",
+    "text": "Timing offset\nIf the notes feel late, raise the offset. If they feel early, lower it. A hint: if your hits keep showing LATE while you are sure you are on the beat, the sound is reaching your ears late. Raise the offset."
+  },
+  {
+    "objectID": "options.html#test-timing",
+    "href": "options.html#test-timing",
+    "title": "Options",
+    "section": "Test timing",
+    "text": "Test timing\n\n\n\nThe easy way. TEST TIMING plays 16 clicks at 120 BPM. Tap along on every beat (press D, F, J or K, or tap the screen). The game takes the middle value of your taps and sets the offset for you."
+  },
+  {
+    "objectID": "options.html#view",
+    "href": "options.html#view",
+    "title": "Options",
+    "section": "View",
+    "text": "View\nThe game is drawn in true 16-bit style, at 320 × 224 pixels, and zoomed up to fit your screen.\n\nSharp pixels: every game pixel is exactly the same size, with a black border around the picture. Best on a computer.\nFill screen: the picture stretches to fill as much of the screen as possible. Best on a phone, and the default on touch screens.\n\nPress F to switch at any time. The game remembers your choice."
+  },
+  {
+    "objectID": "options.html#bluetooth-headphones",
+    "href": "options.html#bluetooth-headphones",
+    "title": "Options",
+    "section": "Bluetooth headphones",
+    "text": "Bluetooth headphones\nBluetooth headphones and speakers play the sound a little late, often a quarter of a second. In a rhythm game that matters.\n\nBest: play with wired headphones or the device’s own speakers.\nWith Bluetooth: set the TIMING OFFSET to about +150 to +250 ms, or run TEST TIMING with the headphones on.\nSwitch back to the speakers? Run TEST TIMING again.\n\n\nThe game keeps the music and the notes locked together using the sound card’s own clock. They cannot drift apart during a song. If the timing feels off, it is the same all the way through, and the offset fixes it."
+  },
+  {
+    "objectID": "credits.html",
+    "href": "credits.html",
+    "title": "Credits",
+    "section": "",
+    "text": "SINTERYTHMIA: A PEPERNOTEN WARS RHYTHM GAME (C) 2026 Designed by M. Oliveira for a special occasion, co-built with AI\nSinterythmia is a companion game to Sint vs Santa: The Pepernoten Wars. Same world, same music, same Goedheiligman, but this time you fight with rhythm instead of a staff."
+  },
+  {
+    "objectID": "credits.html#a-note-on-the-cola-empire",
+    "href": "credits.html#a-note-on-the-cola-empire",
+    "title": "Credits",
+    "section": "A note on the Cola Empire",
+    "text": "A note on the Cola Empire\nThe Cola Empire and its “COLA” brand are made up. Any resemblance to a real fizzy drink is a coincidence that Santa would like to discuss with his lawyers."
+  },
+  {
+    "objectID": "credits.html#limited-warranty",
+    "href": "credits.html#limited-warranty",
+    "title": "Credits",
+    "section": "Limited warranty",
+    "text": "Limited warranty\nOlivetree Studios guarantees that this game contains no real cola, no calories and no raisins. If you lose the beat, please contact your local street organ.\n\n▶ Play now"
+  }
+]
